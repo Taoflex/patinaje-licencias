@@ -1,0 +1,4 @@
+{
+ "datos": "{\"ultima\":\"2.0\",\"versiones\":[{\"version\":\"2.0\",\"fecha\":\"07/12/2026\",\"novedades\":[],\"url\":\"https://github.com/Taoflex/patinaje-licencias/releases/download/v2.0/actualizacion-2.0.zip\",\"instalador\":\"https://github.com/Taoflex/patinaje-licencias/releases/download/v2.0/Instalar-Patinaje-de-velocidad-2.0.exe\",\"sha256\":\"da91ba86b9e10b12e398ecf5114d0d23f368cdd1eb2086f690a4d42578a92687\",\"obligatoria\":false}]}",
+ "firma": "50ca8ff23cf0391669ea35a7f8ecc4435329be43b09baf7aebd38541001b04add62f44332daeacb4f79045d5d32cece2d08ed8bd62f0908f320e4f811265b40b"
+}
