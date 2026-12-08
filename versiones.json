@@ -1,4 +1,4 @@
 {
- "datos": "{\"ultima\":\"2.0\",\"versiones\":[{\"version\":\"2.0\",\"fecha\":\"07/12/2026\",\"novedades\":[],\"url\":\"https://github.com/Taoflex/patinaje-licencias/releases/download/v2.0/actualizacion-2.0.zip\",\"instalador\":\"https://github.com/Taoflex/patinaje-licencias/releases/download/v2.0/Instalar-Patinaje-de-velocidad-2.0.exe\",\"sha256\":\"da91ba86b9e10b12e398ecf5114d0d23f368cdd1eb2086f690a4d42578a92687\",\"obligatoria\":false}]}",
- "firma": "50ca8ff23cf0391669ea35a7f8ecc4435329be43b09baf7aebd38541001b04add62f44332daeacb4f79045d5d32cece2d08ed8bd62f0908f320e4f811265b40b"
+ "datos": "{\"ultima\":\"2.1\",\"versiones\":[{\"version\":\"2.1\",\"fecha\":\"08/12/2026\",\"novedades\":[],\"url\":\"https://github.com/Taoflex/patinaje-licencias/releases/download/v2.1/actualizacion-2.1.zip\",\"instalador\":\"https://github.com/Taoflex/patinaje-licencias/releases/download/v2.1/Instalar-Taoflex-Gestion-de-torneos-2.1.exe\",\"sha256\":\"d3bf92a82f4e674f71239ecf3988da3e99c82203792d6ad72ca623e0a8626be8\",\"obligatoria\":false}]}",
+ "firma": "79ae7651fed26c4ebdec1a5ec1e2a37934cc04cbde3bbb869615e84753cb5c29f3a20a4538c0c96eca28fb020718d506414d59365a88d224579e1d46eca2d500"
 }
